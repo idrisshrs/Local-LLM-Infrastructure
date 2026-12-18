@@ -1,6 +1,6 @@
 # Local LLM Infrastructure
 
-Personal lab: a self-hosted stack to run open language models locally with Docker, Ollama and Open WebUI, plus an Ollama Modelfile that defines a custom technical assistant.
+Personal lab and local test environment: a self-hosted stack to run open language models locally with Docker, Ollama and Open WebUI, plus an Ollama Modelfile that defines a custom technical assistant.
 
 This is a learning project built on existing open models. It does not involve training a model, and it is not a production-grade MLOps setup.
 
@@ -45,7 +45,7 @@ docker compose exec ollama ollama pull <model-name>
 `Idriss-Lab-Lead.Modelfile` builds a local assistant on top of `dolphin-mixtral`:
 
 - ChatML prompt template with matching stop tokens;
-- French system prompt oriented toward explaining programming, Linux, networking and automation concepts, and analysing logs and errors in an authorised test environment;
+- French system prompt oriented toward explaining programming, Linux, networking and automation concepts, and analysing logs and errors in a local test environment;
 - `temperature 0.3` and `num_ctx 8192` for fairly factual answers on a moderate context window.
 
 Create and run it (the base model is large, about 47B parameters, so check the available disk space and memory first):
